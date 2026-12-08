@@ -1,0 +1,689 @@
+/* MENU DE HAMBURGUESA */
+#menu {
+  display: none;
+}
+
+.menu-icon {
+  font-size: 30px;
+  cursor: pointer;
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1001;
+}
+
+.menu-lateral {
+  position: fixed;
+  top: 0;
+  left: -260px;
+  width: 230px;
+  height: 100%;
+  background: #E0FFC3;
+  padding: 60px 15px;
+  box-sizing: border-box;
+  transition: 0.4s;
+  z-index: 1000;
+}
+
+.menu-lateral h2 {
+  text-align: center;
+}
+
+.menu-lateral a {
+  display: block;
+  padding: 12px;
+  text-decoration: none;
+  color: #65445B;
+}
+
+.menu-lateral a:hover {
+  background: #FFC3E5;
+}
+
+/* ABRIR MENU */
+#menu:checked ~ .menu-lateral {
+  left: 0;
+}
+
+/* ORDEN GENERAL */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Trebuchet MS", sans-serif;
+  background: #FFFAF2;
+  color: #65445B;
+}
+
+h1, h2, h3 {
+  text-align: center;
+  font-family: Georgia, serif;
+}
+
+p {
+  text-align: center;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+section {
+  padding: 35px 20px;
+}
+
+section p {
+  line-height: 1.6;
+}
+
+/* ENCABEZADO */
+header {
+  background: linear-gradient(135deg, #E0FFC3, #FFC3E5);
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 0 0 25px 25px;
+}
+
+header h1 {
+  color: #8A4D79;
+  font-family: Georgia, serif;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #65445B;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 18px;
+}
+
+/* PRODUCTOS */
+.categorias {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 900px;
+  margin: 25px auto;
+}
+
+.categorias a {
+  text-align: center;
+  text-decoration: none;
+  color: #8A4D79;
+  background: #FFC3E5;
+  padding: 25px 10px;
+  border-radius: 15px;
+  font-weight: bold;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+.categorias a:hover {
+  background: #E0FFC3;
+}
+
+/* GALERIA */
+.galeria img {
+  width: 95%;
+  max-width: 1100px;
+  height: 450px;
+  object-fit: cover;
+  display: block;
+  margin: 25px auto;
+  border-radius: 20px;
+}
+
+/* CATEGORIAS Y PRODUCTOS */
+.pagina-categoria {
+  background: linear-gradient(135deg, #E0FFC3, #FFC3E5);
+  min-height: 100vh;
+}
+
+.pagina-categoria h1 {
+  text-align: center;
+  color: #8A4D79;
+  font-family: Georgia, serif;
+  font-size: 35px;
+  padding: 20px;
+}
+
+.productos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.producto {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 12px;
+  border-radius: 15px;
+}
+
+.producto img {
+  width: 100%;
+  height: 210px;
+  object-fit: contain;
+  background: white;
+  padding: 5px;
+  box-sizing: border-box;
+  border-radius: 12px;
+}
+
+.producto:nth-child(odd) img {
+  border: 5px solid #B9E99B;
+}
+
+.producto:nth-child(even) img {
+  border: 5px solid #F3A9D0;
+}
+
+.producto p {
+  text-align: center;
+  color: #65445B;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 16px;
+  margin-top: 12px;
+}
+
+.pagina-categoria > a {
+  display: block;
+  text-align: center;
+  color: #8A4D79;
+  padding: 20px;
+  font-weight: bold;
+}
+
+/* =================================
+   PAGINA DE INFORMACION - SYR STORE
+   ================================= */
+.pagina {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.informacion > h1 {
+  text-align: center;
+  color: #8A4D79;
+  font-family: Georgia, serif;
+  font-size: 38px;
+  margin-bottom: 25px;
+}
+
+.bienvenida {
+  text-align: center;
+  background: #F5EBD8;
+  padding: 25px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  color: #65445B;
+}
+
+.apartado {
+  background: rgba(255,255,255,0.85);
+  padding: 25px;
+  margin: 25px 0;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(138,77,121,0.10);
+}
+
+.apartado:nth-of-type(odd) {
+  border: 4px solid #B9E99B;
+}
+
+.apartado:nth-of-type(even) {
+  border: 4px solid #F3A9D0;
+}
+
+.apartado h2 {
+  text-align: center;
+  color: #8A4D79;
+  font-family: Georgia, serif;
+  margin-bottom: 20px;
+}
+
+.apartado p {
+  color: #65445B;
+  font-family: "Trebuchet MS", sans-serif;
+  line-height: 1.7;
+}
+
+.pagina-informacion .envios ul {
+  text-align: center;
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+}
+
+.pagina-informacion .envios li {
+  text-align: center;
+  margin: 12px 0;
+}
+
+.pagina-informacion .imagen-completa {
+  display: block;
+  width: 90%;
+  max-width: 750px;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 15px;
+}
+
+.pagina-informacion .redes {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.pagina-informacion .imagen-redes {
+  flex: 0 1 230px;
+  width: 230px;
+}
+
+.pagina-informacion .imagen-redes img {
+  display: block;
+  width: 100%;
+  max-width: 230px;
+  height: auto;
+  border-radius: 15px;
+}
+
+.pagina-informacion .texto-redes {
+  flex: 1;
+  text-align: center;
+}
+
+/* PREGUNTAS FRECUENTES */
+.pregunta {
+  background: #FFF1F8;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 12px;
+  border-left: 5px solid #F3A9D0;
+}
+
+.pregunta:nth-child(even) {
+  background: #F1FFE8;
+  border-left-color: #B9E99B;
+}
+
+/* DESPEDIDA */
+.final {
+  background: linear-gradient(135deg, #E0FFC3, #FFC3E5);
+  padding: 30px;
+  margin-top: 30px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.final h2 {
+  color: #8A4D79;
+  font-family: Georgia, serif;
+}
+
+.final p {
+  color: #65445B;
+}
+
+.volver-inicio {
+  display: block;
+  text-align: center;
+  margin: 25px auto;
+  color: #8A4D79;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 15px;
+}
+
+/* =================================
+   ADAPTACION PARA CELULARES
+   ================================= */
+@media (max-width: 768px) {
+  .categorias {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .productos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pagina-informacion .imagen-completa {
+    width: 100%;
+  }
+
+  .pagina-informacion .redes {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .pagina-informacion .imagen-redes {
+    width: 100%;
+    max-width: 220px;
+    flex: none;
+  }
+
+  .pagina-informacion .imagen-redes img {
+    max-width: 220px;
+  }
+
+  .pagina-informacion .texto-redes {
+    width: 100%;
+  }
+}
+
+/* =================================
+   ESTILOS DEL TICKET (AISLADOS)
+   Agrega class="pagina-ticket" al body de tu HTML del ticket
+   ================================= */
+body.pagina-ticket {
+  font-family: monospace;
+  background: #eeeeee;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.ticket {
+  background: white;
+  width: 300px;
+  padding: 20px;
+  border: 1px dashed black;
+  text-align: center;
+}
+
+.ticket h2 {
+  margin-bottom: 5px;
+}
+
+.ticket .linea {
+  border-top: 1px dashed black;
+  margin: 10px 0;
+}
+
+.ticket .producto {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+  background: transparent;
+  padding: 0;
+}
+
+.ticket button {
+  background: black;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+@media print {
+  body.pagina-ticket {
+    background: white;
+  }
+  .ticket button {
+    display: none;
+  }
+}
+/* =================================
+   CARRITO DE COMPRAS - SYR STORE
+================================= */
+
+.pagina-carrito .tienda,
+.pagina-carrito .carrito {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #F5EBD8;
+    border-radius: 20px;
+}
+
+.pagina-carrito .producto-compra {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 15px;
+    border: 3px solid #B9E99B;
+    text-align: center;
+}
+
+.pagina-carrito .producto-compra h3 {
+    color: #8A4D79;
+}
+
+.pagina-carrito button {
+    background: #FFC3E5;
+    color: #65445B;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.pagina-carrito button:hover {
+    background: #E0FFC3;
+}
+
+.pagina-carrito .carrito {
+    text-align: center;
+    border: 3px solid #F3A9D0;
+}
+
+.pagina-carrito .item-carrito {
+    background: white;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.pagina-carrito .ticket-compra {
+    max-width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border: 2px dashed #8A4D79;
+    text-align: center;
+}
+
+.pagina-carrito .ticket-compra p {
+    line-height: 1.6;
+}
+
+@media print {
+    body.pagina-carrito * {
+        visibility: hidden;
+    }
+
+    body.pagina-carrito #ticket,
+    body.pagina-carrito #ticket * {
+        visibility: visible;
+    }
+
+    body.pagina-carrito #ticket {
+        display: block !important;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 300px;
+        margin: 0;
+        border: none;
+    }
+
+    body.pagina-carrito #ticket button {
+        display: none;
+    }
+}
+/* METODOS DE PAGO */
+
+.pagina-carrito .pago {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #F5EBD8;
+    border: 3px solid #B9E99B;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.pagina-carrito .pago select,
+.pagina-carrito .pago input {
+    display: block;
+    width: 90%;
+    max-width: 350px;
+    margin: 15px auto;
+    padding: 12px;
+    border: 2px solid #F3A9D0;
+    border-radius: 10px;
+    background: white;
+    color: #65445B;
+    box-sizing: border-box;
+}
+
+.pagina-carrito .pago label {
+    display: block;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #8A4D79;
+}
+
+#mensaje-pago {
+    font-weight: bold;
+    color: #8A4D79;
+}
+
+/* =================================
+   MEJORAS DE PRODUCTOS - SYR STORE
+================================= */
+
+/* TARJETAS DE PRODUCTOS */
+.pagina-categoria .producto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 18px;
+    transition: transform 0.2s ease;
+    box-shadow: 0 4px 12px rgba(138, 77, 121, 0.10);
+}
+
+.pagina-categoria .producto:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGEN */
+.pagina-categoria .producto img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    background: white;
+    border-radius: 12px;
+}
+
+/* NOMBRE */
+.pagina-categoria .producto p {
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+/* PRECIO */
+.pagina-categoria .producto .precio {
+    font-size: 17px;
+    font-weight: bold;
+    color: #8A4D79;
+}
+
+/* BOTON AGREGAR */
+.pagina-categoria .producto button {
+    background: #FFC3E5;
+    color: #65445B;
+    border: 2px solid #F3A9D0;
+    padding: 12px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-top: 8px;
+}
+
+.pagina-categoria .producto button:hover {
+    background: #E0FFC3;
+    border-color: #B9E99B;
+}
+
+/* =================================
+   MEJORAS DEL CARRITO
+================================= */
+
+.pagina-carrito .tienda,
+.pagina-carrito .carrito,
+.pagina-carrito .pago {
+    box-sizing: border-box;
+    width: 90%;
+}
+
+.pagina-carrito .item-carrito {
+    border: 2px solid #F3A9D0;
+    color: #65445B;
+}
+
+.pagina-carrito .carrito h2,
+.pagina-carrito .pago h2 {
+    color: #8A4D79;
+}
+
+.pagina-carrito #total {
+    font-size: 22px;
+    font-weight: bold;
+    color: #8A4D79;
+}
+
+/* BOTONES DEL CARRITO */
+.pagina-carrito button {
+    transition: 0.3s;
+}
+
+.pagina-carrito button:hover {
+    transform: scale(1.03);
+}
+
+/* =================================
+   ADAPTACION A CELULARES
+================================= */
+
+@media (max-width: 768px) {
+    .productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .pagina-categoria .producto {
+        padding: 10px;
+    }
+
+    .pagina-categoria .producto img {
+        height: 150px;
+    }
+
+    .pagina-categoria .producto button {
+        width: 100%;
+        padding: 10px 5px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 400px) {
+    .productos {
+        grid-template-columns: 1fr;
+    }
+}
